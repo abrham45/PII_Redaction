@@ -1,0 +1,37 @@
+**BUSINESS PARTNERSHIP AGREEMENT BETWEEN [REDACTED_NAME_1] **of [REDACTED_ADDRESS_1], PPS Number: [REDACTED_PPS_NUMBER_1], Phone: [REDACTED_PHONE_NUMBER_1], Email: [REDACTED_EMAIL_ADDRESS_1], Irish Passport Number: [REDACTED_PASSPORT_NUMBER_1]** AND [REDACTED_NAME_2]** of [REDACTED_ADDRESS_2], PPS Number: [REDACTED_PPS_NUMBER_2], Phone: [REDACTED_PHONE_NUMBER_2], Email: [REDACTED_EMAIL_ADDRESS_2], Irish Passport Number: [REDACTED_PASSPORT_NUMBER_2] (hereinafter individually referred to as a \"Partner\" and collectively as the \"Partners\").
+
+This Business Partnership Agreement (the \"Agreement\") is made on [REDACTED_DATE_1], between the Partners, both residents of [REDACTED_ADDRESS_3], who agree to form a partnership under the name \"[REDACTED_COMPANY_NAME_1]\" (the \"Partnership\") for selling used airplane parts, subject to the following terms:
+
+**1. FORMATION**
+
+The Partners form a general partnership under Irish law named \"[REDACTED_COMPANY_NAME_1]\" with principal place of business at Unit 7, Dublin Industrial Estate, Glasnevin, Dublin 11, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_3], Email: [REDACTED_EMAIL_ADDRESS_3], VAT Number: IE[REDACTED_PPS_NUMBER_1].
+
+**2. PURPOSE**
+
+The Partnership will source, refurbish, market, and sell used airplane parts and engage in related activities as agreed by the Partners.
+
+**3. CAPITAL CONTRIBUTIONS**
+
+Initial capital of €50,000 contributed as follows: [REDACTED_NAME_1]: €30,000 (60%), [REDACTED_NAME_2]: €20,000 (40%). Additional contributions may be required by unanimous agreement.
+
+**4. PARTNERSHIP INTERESTS AND PROFIT AND LOSS ALLOCATION**
+
+Partnership interests: [REDACTED_NAME_1]: 60%, [REDACTED_NAME_2]: 40%. Profits and losses allocated proportionally.
+
+**5. MANAGEMENT AND OPERATION**
+
+Both Partners have equal management rights. Major decisions require unanimous agreement including: admitting new partners, selling substantially all assets, incurring debt over €10,000, and changing business nature. Partnership funds deposited at Bank of [REDACTED_ADDRESS_3], [REDACTED_BANK_INFORMATION_1], [REDACTED_REFERENCE_NUMBER_1]. Both Partners' signatures required for withdrawals over €2,500.
+
+**7. SALARIES AND DRAWINGS**
+
+Each Partner receives €3,000 monthly drawing against profit share.
+
+**8. DUTIES AND RESPONSIBILITIES**
+
+[REDACTED_NAME_1] (Driver's License: [REDACTED_LICENSE_NUMBER_1], Aircraft Maintenance License: AML-IE-[REDACTED_LICENSE_NUMBER_1]) handles marketing, sales, and financial management.[REDACTED_NAME_2] (Driver's License: [REDACTED_LICENSE_NUMBER_2], Chartered Accountant License: CA-IE-[REDACTED_LICENSE_NUMBER_2]) handles sourcing, quality control, and inventory.
+
+No Partner may transfer their interest without first offering to the other Partner, who has 30 days to accept. Value determined by mutual agreement or independent appraisal. Upon death, disability, or retirement, the surviving Partner may purchase the other's interest at fair market value. If not exercised, the Partnership dissolves. Partnership dissolves upon Partners' agreement, death, retirement, or disability. Upon dissolution, assets pay creditors first, then return capital contributions, then distribute remaining funds per ownership percentages. Disputes resolved through good faith discussion, then mediation, then arbitration under Chartered Institute of Arbitrators, Irish Branch rules in Dublin, [REDACTED_ADDRESS_3]. This Agreement constitutes the entire agreement, may only be modified in writing, and is governed by Irish law.
+
+IN WITNESS WHEREOF, the Partners have executed this Agreement as of the date first above written.WITNESSED BY: [REDACTED_NAME_3], Address: 28 Fitzwilliam Square, Dublin 2, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_4]; [REDACTED_NAME_4], Address: 17 Stephen's Green, Dublin 2, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_5]
+
+**Tax Information**: Partnership Tax Reference: [REDACTED_PPS_NUMBER_1]-[REDACTED_PPS_NUMBER_2], Revenue Registration: [REDACTED_REFERENCE_NUMBER_2], Employer Registration: ER-[REDACTED_LICENSE_NUMBER_1]-[REDACTED_LICENSE_NUMBER_2]

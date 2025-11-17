@@ -1,0 +1,15 @@
+**BUSINESS PARTNERSHIP AGREEMENT BETWEEN [REDACTED_NAME_1] **of [REDACTED_ADDRESS_1], PPS Number: [REDACTED_PPS_NUMBER_1], Phone: [REDACTED_PHONE_NUMBER_1], Email: [REDACTED_EMAIL_ADDRESS_1], Irish Passport Number: [REDACTED_PASSPORT_NUMBER_1]** AND [REDACTED_NAME_2]** of [REDACTED_ADDRESS_2], PPS Number: [REDACTED_PPS_NUMBER_2], Phone: [REDACTED_PHONE_NUMBER_2], Email: [REDACTED_EMAIL_ADDRESS_2], Irish Passport Number: [REDACTED_PASSPORT_NUMBER_2] (hereinafter individually referred to as a \"Partner\" and collectively as the \"Partners\").
+
+This Business Partnership Agreement (the \"Agreement\") is made on [REDACTED_DATE_1], between the Partners, both residents of [REDACTED_ADDRESS_3], who agree to form a partnership under the name \"[REDACTED_COMPANY_NAME_1]\" (the \"Partnership\") for selling used airplane parts, subject to the following terms:
+
+**1. FORMATION**
+
+The Partners form a general partnership under Irish law named \"[REDACTED_COMPANY_NAME_1]\" with principal place of business at Unit 7, Dublin Industrial Estate, Glasnevin, Dublin 11, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_3], Email: [REDACTED_EMAIL_ADDRESS_3], VAT Number: IE[REDACTED_PPS_NUMBER_1].
+
+**2. PURPOSE**
+
+The Partnership will source, refurbish, market, and sell used airplane parts and engage in related activities as agreed by the Partners.
+
+IN WITNESS WHEREOF, the Partners have executed this Agreement as of the date first above written.WITNESSED BY: [REDACTED_NAME_3], Address: 28 Fitzwilliam Square, Dublin 2, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_4]; [REDACTED_NAME_4], Address: 17 Stephen's Green, Dublin 2, [REDACTED_ADDRESS_3], Phone: [REDACTED_PHONE_NUMBER_5]
+
+**Tax Information**: Partnership Tax Reference: [REDACTED_PPS_NUMBER_1]-[REDACTED_PPS_NUMBER_2], Revenue Registration: [REDACTED_REFERENCE_NUMBER_1], Employer Registration: [REDACTED_REFERENCE_NUMBER_2]
