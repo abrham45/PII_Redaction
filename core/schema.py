@@ -36,7 +36,6 @@ def normalize_entity_type(raw_label: str) -> str:
 
     Examples from your data:
       - "Name"
-      - "Na   me"
       - "Company_Name"
       - "Bank_Informarion"
       - "Bank_Information"
